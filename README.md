@@ -27,6 +27,12 @@ La decisión debe respetar el skill `qa-playwright-workflow` del agente QA.
 - [Caso UPD-001](test-cases/UPD-001-actualizar-telefono.md)
 - [Caso FIL-001](test-cases/FIL-001-filtro-precio-zapatos.md)
 
+## Entrega
+
+- Rama principal: `main`
+- Rama de entrega: `feature/qa-automation-delivery`
+- El XLSX se entrega fuera del proyecto para mantener separado el artefacto documental del código fuente.
+
 ## Datos de prueba
 
 La prueba genera una cédula y un correo YOPmail únicos en cada ejecución desde `data/registration-data.factory.ts`. Se puede fijar un identificador para reproducir una ejecución con `TEST_RUN_ID` y cambiar la contraseña con `TEST_PASSWORD` sin editar el test.
